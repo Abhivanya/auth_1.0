@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env
+.vscode/
+your_jwt_secret
